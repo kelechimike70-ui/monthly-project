@@ -28,8 +28,8 @@ products = {
         "selling_price": 20000
     },
     "potato": {
-        "buying_price": 1800,
-        "selling_price": 2500
+        "buying_price": 18000,
+        "selling_price": 25000
     }
 }
 
